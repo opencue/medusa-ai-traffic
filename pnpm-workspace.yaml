@@ -1,0 +1,10 @@
+# Makes this package its own workspace root, so pnpm stops walking up the
+# tree. Without it, pnpm finds an unrelated workspace on a contributor's
+# machine and tries to install its private members.
+packages: []
+allowBuilds:
+  '@medusajs/telemetry': set this to true or false
+  '@swc/core': set this to true or false
+  esbuild: set this to true or false
+  msgpackr-extract: set this to true or false
+  protobufjs: set this to true or false
