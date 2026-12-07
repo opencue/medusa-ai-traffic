@@ -86,6 +86,10 @@ mobile apps) show up as direct traffic.
 pnpm install
 pnpm test     # unit tests
 pnpm build    # medusa plugin:build
+
+# module + migration against a real Postgres
+docker run -d --rm --name ait-pg -e POSTGRES_PASSWORD=postgres -p 127.0.0.1:55491:5432 postgres:16
+DB_HOST=localhost DB_PORT=55491 DB_USERNAME=postgres DB_PASSWORD=postgres pnpm test:integration
 ```
 
 ## License
