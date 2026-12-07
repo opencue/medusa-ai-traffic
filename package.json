@@ -1,5 +1,5 @@
 {
-  "name": "@opencue/medusa-ai-traffic",
+  "name": "medusa-ai-traffic",
   "version": "0.1.0",
   "description": "Count the shoppers that AI assistants (ChatGPT, Perplexity, Claude, Gemini, Copilot…) send to a Medusa v2 store, and how many of them order. No cookies, no IPs, no personal data.",
   "author": "opencue",
@@ -68,11 +68,11 @@
     "vite": "^5.2.11"
   },
   "peerDependencies": {
-    "@medusajs/admin-sdk": "^2.13.4",
-    "@medusajs/framework": "^2.13.4",
-    "@medusajs/icons": "^2.13.4",
-    "@medusajs/medusa": "^2.13.4",
-    "@medusajs/ui": "^4.1.0"
+    "@medusajs/admin-sdk": "^2.13.0",
+    "@medusajs/framework": "^2.13.0",
+    "@medusajs/icons": "^2.13.0",
+    "@medusajs/medusa": "^2.13.0",
+    "@medusajs/ui": "^4.0.0"
   },
   "engines": {
     "node": ">=20"

@@ -1,9 +1,9 @@
 /**
- * Browser helper for @opencue/medusa-ai-traffic. No cookies: one random
+ * Browser helper for medusa-ai-traffic. No cookies: one random
  * visitor key in localStorage, sent only when the landing came from an AI
  * assistant (utm_source or referrer). Plain ES module, no dependencies.
  *
- *   import { trackAiLanding, linkAiCart } from "@opencue/medusa-ai-traffic/client"
+ *   import { trackAiLanding, linkAiCart } from "medusa-ai-traffic/client"
  *   trackAiLanding({ backendUrl, publishableKey })
  *   // after the cart is created:
  *   linkAiCart({ backendUrl, publishableKey, cartId })
