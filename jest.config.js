@@ -1,10 +1,7 @@
 /**
- * Unit tests only.
- *
- * Everything worth testing here — config resolution, check selection and the
- * scoring maths — is pure, so it runs without a database or a Medusa
- * container. Integration tests belong in the consuming shop, where real
- * products and a real translations module exist.
+ * Unit tests (the *.unit.spec.ts files under src): input validation, source
+ * classification, recording and stats logic against an in-memory store.
+ * The module against a real Postgres runs from jest.integration.config.js.
  */
 module.exports = {
   transform: {

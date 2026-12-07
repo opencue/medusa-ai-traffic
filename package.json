@@ -40,6 +40,7 @@
     "build": "medusa plugin:build",
     "dev": "medusa plugin:develop",
     "test": "TEST_TYPE=unit NODE_OPTIONS=--experimental-vm-modules jest --silent --runInBand --forceExit --passWithNoTests",
+    "test:integration": "TEST_TYPE=integration:modules NODE_OPTIONS=--experimental-vm-modules jest -c jest.integration.config.js --runInBand --forceExit",
     "prepublishOnly": "medusa plugin:build"
   },
   "devDependencies": {
