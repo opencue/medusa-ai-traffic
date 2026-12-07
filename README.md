@@ -1,4 +1,4 @@
-# @opencue/medusa-ai-traffic
+# medusa-ai-traffic
 
 How many shoppers do ChatGPT, Perplexity, Claude, Gemini and Copilot send to your
 Medusa v2 store, which pages they land on, and how many of them order?
@@ -21,14 +21,14 @@ DeepSeek, Grok, Meta AI, Mistral Le Chat, You.com, Phind
 ## Install
 
 ```bash
-npm install @opencue/medusa-ai-traffic   # or pnpm / yarn
+npm install medusa-ai-traffic   # or pnpm / yarn
 ```
 
 ```ts
 // medusa-config.ts
 module.exports = defineConfig({
   // …
-  plugins: [{ resolve: "@opencue/medusa-ai-traffic", options: {} }],
+  plugins: [{ resolve: "medusa-ai-traffic", options: {} }],
 })
 ```
 
@@ -41,7 +41,7 @@ npx medusa db:migrate   # creates the ai_traffic_visit table
 Call `trackAiLanding` once per page load and `linkAiCart` when a cart exists:
 
 ```ts
-import { trackAiLanding, linkAiCart } from "@opencue/medusa-ai-traffic/client"
+import { trackAiLanding, linkAiCart } from "medusa-ai-traffic/client"
 
 const backendUrl = "https://api.example.com"
 const publishableKey = "pk_…"
